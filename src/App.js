@@ -20,11 +20,27 @@ const LEVEL_PARAMS = {
   expert: { fallSpeed: 2.4, spawnInterval: 1600, initialSpawn: 3, maxActive: 6, damage: 1 },
 };
 
+const getCustomPool = () => {
+  try {
+    const raw = localStorage.getItem("ti-ping:custom-words");
+    if (raw) {
+      const words = raw
+        .split(/[\s,]+/)
+        .map((w) => w.trim().toLowerCase())
+        .filter((w) => w.length > 1);
+      if (words.length > 0) return words;
+    }
+  } catch (e) {}
+  return null;
+};
+
 const getLevelConfig = (level, lang) => {
   const params = LEVEL_PARAMS[level];
-  const pool = POOLS[lang]?.[level] || POOLS.en[level];
+  const custom = getCustomPool();
+  const pool = custom || POOLS[lang]?.[level] || POOLS.en[level];
   return { ...params, pool };
 };
+
 
 const TICK_MS = 16;
 const MAX_HEALTH = 3;

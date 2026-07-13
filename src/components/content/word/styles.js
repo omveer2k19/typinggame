@@ -11,6 +11,24 @@ const aboutToPop = keyframes`
   75%      { filter: brightness(1.4) saturate(1.5); transform: translateX(2px); }
 `;
 
+const comboFlame = keyframes`
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(251, 191, 36, 0.45), 0 0 25px rgba(239, 68, 68, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+    border-color: #fbbf24;
+  }
+  33% {
+    box-shadow: 0 -4px 22px rgba(251, 191, 36, 0.65), 0 2px 18px rgba(239, 68, 68, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    border-color: #f97316;
+    transform: translateY(-1px) scale(1.01);
+  }
+  66% {
+    box-shadow: 0 4px 24px rgba(249, 115, 22, 0.65), 0 -2px 20px rgba(239, 68, 68, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    border-color: #ef4444;
+    transform: translateY(1px) scale(0.99);
+  }
+`;
+
+
 export const WordBox = styled.div`
   position: absolute;
   display: flex;
@@ -42,6 +60,17 @@ export const WordBox = styled.div`
     background: linear-gradient(180deg, rgba(94, 234, 212, 0.12), rgba(13, 15, 20, 0.95));
     z-index: 4;
   }
+
+  &.combo-flame {
+    animation: ${comboFlame} 0.8s ease-in-out infinite;
+    background: linear-gradient(180deg, rgba(251, 191, 36, 0.18), rgba(20, 8, 12, 0.95)) !important;
+    z-index: 5;
+
+    .letter {
+      text-shadow: 0 0 8px rgba(251, 191, 36, 0.6);
+    }
+  }
+
 
   &.about-to-pop {
     animation: ${aboutToPop} 0.18s ease-in-out infinite;

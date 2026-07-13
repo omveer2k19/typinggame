@@ -57,6 +57,36 @@ export const Row = styled.div`
   border-radius: 10px;
 `;
 
+export const CustomRow = styled(Row)`
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+`;
+
+export const Textarea = styled.textarea`
+  width: 100%;
+  height: 64px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  padding: 8px 12px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  resize: none;
+  outline: none;
+  transition: border-color 0.15s ease;
+
+  &:focus {
+    border-color: var(--accent);
+  }
+
+  &::placeholder {
+    color: var(--text-faint);
+  }
+`;
+
+
 export const Label = styled.div`
   font-family: 'JetBrains Mono', monospace;
   font-size: 11px;

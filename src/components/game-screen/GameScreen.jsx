@@ -70,6 +70,7 @@ const GameScreen = ({
             y={w.y}
             isMatched={w.id === matchedWordId}
             typingWord={w.id === matchedWordId ? typingWord : ""}
+            combo={combo}
           />
         ))}
         {particles.map((p) => (

@@ -9,7 +9,7 @@ const KIND_BADGE = {
   danger: "DANGER",
 };
 
-const Word = ({ word, kind = "normal", x, y, isMatched, typingWord }) => {
+const Word = ({ word, kind = "normal", x, y, isMatched, typingWord, combo = 0 }) => {
   const clampedY = Math.min(Math.max(y, -20), 90);
 
   let correctCount = 0;
@@ -41,7 +41,9 @@ const Word = ({ word, kind = "normal", x, y, isMatched, typingWord }) => {
 
   const classNames = ["word-box", `kind-${kind}`];
   if (isMatched) classNames.push("matched");
+  if (isMatched && combo >= 10) classNames.push("combo-flame");
   if (progress >= 0.99) classNames.push("about-to-pop");
+
 
   return (
     <S.WordBox
