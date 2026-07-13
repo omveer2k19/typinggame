@@ -12,7 +12,7 @@ const SOUND_FILES = {
 };
 
 const POOL_SIZE = 4;
-const STORAGE_KEY = "writé:audio";
+const STORAGE_KEY = "ti-ping:audio";
 
 const defaultPrefs = { enabled: true, volume: 0.6 };
 

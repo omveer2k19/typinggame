@@ -1,4 +1,4 @@
-const STORAGE_KEY = "writé:lang";
+const STORAGE_KEY = "ti-ping:lang";
 
 let current = "en";
 try {

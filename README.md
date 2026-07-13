@@ -1,20 +1,15 @@
-# Typing Game
+# Ti-Ping
 
+A fast-paced, modern typing speed game built in React. Type the words before they reach the bottom, unlock power-ups, avoid dangers, and beat your high scores!
 
 ## Table of Contents
 
-- [Demo](#demo)
 - [About](#about)
 - [How to Play](#how-to-play)
 - [Features](#features)
-- [Screenshots](#screenshots)
-- [Roadmap](#roadmap)
+- [Development Setup](#development-setup)
+- [Vercel Deployment](#vercel-deployment)
 - [License](#license)
-
-## Demo 
-
-[Play Demo]()
-
 
 ## About <a name = "about"></a>
 
@@ -29,18 +24,38 @@ I developed this game to improve my JavaScript skills and have some fun. The gam
 - You have 3 lives. The game ends when you exhaust all three lives. If you know all the words within a round, you earn the right to proceed to the next round.
 
 ### Features
-- Fast and impressive user interface
-- Dynamically falling words
-- Earn points for each word typed correctly
-- Limited game duration with a timer
-- Display of the earned score and statistics
+- Fast and impressive glassmorphic user interface.
+- Dynamically falling words with adaptive speed.
+- Word power-ups (Slow-Mo, Freeze, +Heart, Bomb Clear) and Dangers.
+- Integrated audio effects with settings panel.
+- Bilingual Support: English and Turkish.
+- Auto-saving high scores and game statistics (WPM, Accuracy, Combos).
 
+## Development Setup
 
-## Screenshots <a name = "screenshots"></a>
+To run this project locally:
 
-![Screenshot 1]
-![Screenshot 2]
-![Screenshot 3]
-![Screenshot 4]
+```bash
+# 1. Clone the repository and install dependencies
+npm install
+
+# 2. Run the development server
+npm start
+
+# 3. Run the test suite
+npm test
+```
+
+## Vercel Deployment
+
+This project is configured to deploy directly to Vercel:
+
+1. Push your repository to GitHub.
+2. Go to the [Vercel Dashboard](https://vercel.com/) and click **Add New** -> **Project**.
+3. Import your `ti-ping` repository.
+4. Keep the default settings (Vercel automatically detects the Create React App configuration).
+5. Click **Deploy**.
+
+---
 
 Design by Himanshu

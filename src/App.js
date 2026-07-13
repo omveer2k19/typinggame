@@ -346,7 +346,7 @@ const App = () => {
 
   useEffect(() => {
     if (health <= 0 && currentState === "game") {
-      const key = `writé:highscore:${levelRef.current}`;
+      const key = `ti-ping:highscore:${levelRef.current}`;
       const prev = parseInt(localStorage.getItem(key) || "0", 10);
       if (score > prev) {
         localStorage.setItem(key, String(score));

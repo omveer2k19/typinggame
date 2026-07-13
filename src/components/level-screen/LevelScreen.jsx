@@ -40,6 +40,9 @@ const LevelScreen = ({ level, setLevel }) => {
           type falling words · <kbd>Esc</kbd> to clear · <kbd>Tab</kbd> to pause
         </S.Hint>
       </S.LevelContent>
+      <S.Footer>
+        Design by Himanshu
+      </S.Footer>
       {settingsOpen ? <Settings onClose={() => setSettingsOpen(false)} /> : null}
     </S.Level>
   );

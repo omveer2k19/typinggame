@@ -102,3 +102,20 @@ export const LevelButton = styled.button`
     transform: translateY(-1px);
   }
 `;
+
+export const Footer = styled.div`
+  padding: 24px 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--text-dim);
+  opacity: 0.5;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: opacity 0.2s ease;
+  user-select: none;
+
+  &:hover {
+    opacity: 0.8;
+  }
+`;
+

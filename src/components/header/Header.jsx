@@ -1,6 +1,6 @@
 import * as S from "./styles";
 
-const LOGO = "writé";
+const LOGO = "ti-ping";
 
 const Header = ({ score, combo, multiplier, wave, wpm, accuracy }) => {
   return (

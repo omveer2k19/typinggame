@@ -14,7 +14,7 @@ const GameOver = ({
   onMenu,
 }) => {
   const highScore = parseInt(
-    (typeof window !== "undefined" && localStorage.getItem(`writé:highscore:${level}`)) || "0",
+    (typeof window !== "undefined" && localStorage.getItem(`ti-ping:highscore:${level}`)) || "0",
     10
   );
 
